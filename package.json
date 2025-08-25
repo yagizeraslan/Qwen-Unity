@@ -1,0 +1,39 @@
+{
+  "name": "com.yagizeraslan.qwen",
+  "version": "1.0.0",
+  "displayName": "Qwen API for Unity",
+  "description": "A lightweight, streaming-supported integration of the Qwen AI API for Unity projects.",
+  "unity": "2020.3",
+  "type": "library",
+  "documentationUrl": "https://github.com/yagizeraslan/Qwen-Unity/blob/main/README.md",
+  "changelogUrl": "https://github.com/yagizeraslan/Qwen-Unity/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/yagizeraslan/Qwen-Unity/blob/main/LICENSE",
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6"
+  },
+  "keywords": [
+    "qwen",
+    "alibaba",
+    "ai",
+    "api",
+    "chat",
+    "language model",
+    "llm",
+    "ai assistant",
+    "streaming",
+    "unitask",
+    "unity async"
+  ],
+  "author": {
+    "name": "Yagiz ERASLAN",
+    "email": "yagizeraslan@gmail.com",
+    "url": "https://www.linkedin.com/in/yagizeraslan/"
+  },
+  "samples": [
+    {
+      "displayName": "Qwen Chat Example",
+      "description": "Complete example of a Qwen chat interface.",
+      "path": "Samples~/Qwen-Chat"
+    }
+  ]
+}
